@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Sau Tiếng Ồn Upload Bridge</title>
+<meta name="claude:search" content="Privacy policy for the Sau Tiếng Ồn Upload Bridge, a small desktop tool that uploads a podcast channel's own videos to YouTube and TikTok. A plain, formally set legal page with numbered sections explaining what data is stored, where, and how to delete it.">
+<style>
+/* VOICE: formal, plain legal memo
+   IDEA: a printed policy sheet
+   PICTURE: none; the text is the object
+   COLOUR and TYPE: black on white, Source Serif 4 headings, Inter body
+   LAYOUT: one centred column, 70ch */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121416);--ink:light-dark(#141414,#e8e8e6);--mute:light-dark(#555,#a6a6a2);--rule:light-dark(#dcdcdc,#2c2f33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:70ch;margin:0 auto;padding:clamp(32px,6vw,72px) max(5vw,18px)}
+h1{font:600 clamp(30px,5vw,44px)/1.08 "Source Serif 4",Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h2{font:600 21px/1.25 "Source Serif 4",Georgia,serif;margin:36px 0 8px}
+.meta{color:var(--mute);font-size:14px;margin:0 0 28px;padding-bottom:20px;border-bottom:1px solid var(--rule)}
+ul{padding-left:1.2em}li{margin:4px 0}
+a{color:inherit}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);color:var(--mute);font-size:14px}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:wght@600&display=swap">
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">Sau Tiếng Ồn Upload Bridge · Effective 9 December 2026</p>
+
+<p>Sau Tiếng Ồn Upload Bridge (“the App”) is a small desktop tool used by the creator of the Sau Tiếng Ồn podcast channel to upload videos they produced to their own YouTube and TikTok accounts. This policy explains what information the App handles and how it is protected.</p>
+
+<h2>1. Who the App is for</h2>
+<p>The App runs only on the channel owner's own computer. It is not offered to the public, has no user registration, and does not collect information about viewers or other TikTok users.</p>
+
+<h2>2. Information the App handles</h2>
+<p>When the channel owner connects a TikTok account through TikTok Login Kit, the App receives and stores:</p>
+<ul>
+<li>OAuth access and refresh tokens issued by TikTok;</li>
+<li>the account's open ID, display name and avatar URL (scope <code>user.info.basic</code>);</li>
+<li>creator settings returned by the Content Posting API, such as allowed privacy levels;</li>
+<li>a local log of upload attempts (file name, caption, publish ID and status).</li>
+</ul>
+<p>The App uses the <code>video.upload</code> and <code>video.publish</code> scopes only to send videos chosen by the channel owner to that same account.</p>
+
+<h2>3. Where it is stored</h2>
+<p>All of this information is stored in a private folder on the channel owner's computer. It is never sent to any server other than TikTok's and Google's own APIs, which receive it only to carry out an upload the owner requested.</p>
+
+<h2>4. Sharing</h2>
+<p>The App does not sell, rent or share personal information with third parties, and it contains no advertising, analytics or tracking.</p>
+
+<h2>5. Retention and deletion</h2>
+<p>Tokens are kept until the owner disconnects the account. To delete all data:</p>
+<ul>
+<li>remove the App in TikTok under <em>Settings and privacy → Security → Apps and services</em>, which revokes its tokens; and</li>
+<li>delete the App's local data folder on the computer.</li>
+</ul>
+
+<h2>6. Security</h2>
+<p>The local bridge accepts requests only from the same computer (127.0.0.1) and from the owner's paired browser extension. Tokens are never shown in the extension or written to logs.</p>
+
+<h2>7. Children</h2>
+<p>The App is not directed at children and does not knowingly process information about anyone under 18.</p>
+
+<h2>8. Changes</h2>
+<p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+
+<h2>9. Contact</h2>
+<p>Questions about this policy can be sent through the Sau Tiếng Ồn YouTube channel: <a href="https://www.youtube.com/channel/UCBPjpltUKd4ZtlZdnGLV6Wg">youtube.com/channel/UCBPjpltUKd4ZtlZdnGLV6Wg</a>.</p>
+
+<footer>Sau Tiếng Ồn Upload Bridge · Privacy Policy</footer>
+</main>
+</body>
+</html>
